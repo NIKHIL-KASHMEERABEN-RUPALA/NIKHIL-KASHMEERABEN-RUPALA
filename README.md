@@ -7,7 +7,6 @@ Building intelligent, explainable and production-minded systems that turn comple
 </div>
 
 ---
-hey
 
 ## 🚀 Featured Projects
 
