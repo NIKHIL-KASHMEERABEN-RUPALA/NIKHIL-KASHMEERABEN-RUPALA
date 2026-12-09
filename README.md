@@ -5,7 +5,7 @@
 Building intelligent, explainable and production-minded systems that turn complex public-sector problems into actionable decisions.
 
 </div>
-h
+
 ---
 
 ## 🚀 Featured Projects
