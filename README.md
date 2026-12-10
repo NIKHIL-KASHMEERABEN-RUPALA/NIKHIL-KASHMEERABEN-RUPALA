@@ -7,7 +7,7 @@ Building intelligent, explainable and production-minded systems that turn comple
 </div>
 
 ---
-hh
+
 ## 🚀 Featured Projects
 
 ### 🏛️ [AI-Powered Land Acquisition Intelligence](https://github.com/NIKHIL-KASHMEERABEN-RUPALA/Bhoomi_Setu_Land_Acquisition_SIH_2026)
